@@ -1,1 +1,8 @@
 
+{
+  "version": 2,
+  "name": "kuru-coffee",
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" }
+  ]
+}
