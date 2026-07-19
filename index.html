@@ -185,8 +185,8 @@
             font-weight: 300;
             line-height: 1.1;
             margin-bottom: 1.5rem;
-            
-            
+            color: var(--white);
+            opacity: 1;
         }
 
         .hero-title span {
@@ -706,8 +706,6 @@
             }
         }
 
-
-
         .gallery-item:hover img {
             transform: scale(1.1);
         }
@@ -998,698 +996,310 @@
             }
 
             .section {
-                padding: 4rem 1.25rem;
+                padding: 4rem 1.5rem;
             }
 
             .section-header {
-                margin-bottom: 3rem;
+                margin-bottom: 2.5rem;
             }
 
-            .origin-grid {
-                gap: 2.5rem;
+            .hero-title {
+                font-size: clamp(2.5rem, 6vw, 4rem);
             }
 
             .origin-text {
                 padding-right: 0;
             }
 
-            .origin-image img {
-                height: 300px;
-            }
-
-            .origin-image::before {
-                top: -10px;
-                right: -10px;
-            }
-
             .stats-row {
-                flex-direction: row;
-                flex-wrap: wrap;
-                gap: 1.5rem;
-            }
-
-            .stat-item {
-                flex: 1;
-                min-width: 80px;
-            }
-
-            .stat-number {
-                font-size: 2rem;
-            }
-
-            .regions {
-                padding: 4rem 1.25rem;
-            }
-
-            .regions-grid {
-                grid-template-columns: 1fr;
-                gap: 1rem;
-            }
-
-            .region-card {
-                padding: 1.75rem 1.5rem;
-            }
-
-            .region-name {
-                font-size: 1.3rem;
-            }
-
-            .process {
-                padding: 4rem 1.25rem;
+                flex-direction: column;
+                gap: 2rem;
             }
 
             .process-steps {
                 flex-direction: column;
-                gap: 2.5rem;
-            }
-
-            .process-steps::before {
-                display: none;
-            }
-
-            .step-number {
-                width: 60px;
-                height: 60px;
-                font-size: 1.2rem;
-            }
-
-            .services {
-                padding: 4rem 1.25rem;
+                gap: 3rem;
             }
 
             .services-grid {
                 grid-template-columns: 1fr;
-                gap: 1.25rem;
-            }
-
-            .service-card {
-                padding: 2rem 1.5rem;
             }
 
             .gallery {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 0.75rem;
-                padding: 0.75rem;
-            }
-
-            .gallery-item {
-                aspect-ratio: 1;
-                border-radius: 10px;
-            }
-
-            .gallery-item img {
-                border-radius: 10px;
-            }
-
-            .gallery-spacer {
-                height: 2.5rem;
-            }
-
-            .contact {
-                padding: 4rem 1.25rem;
+                grid-template-columns: 1fr;
             }
 
             .contact-grid {
-                gap: 2.5rem;
-            }
-
-            .contact-info h3 {
-                font-size: 1.6rem;
+                gap: 2rem;
             }
 
             .contact-form {
-                padding: 1.75rem 1.25rem;
+                padding: 2rem;
             }
-
-            .form-row {
-                grid-template-columns: 1fr;
-                gap: 0;
-            }
-
-            .footer {
-                padding: 3rem 1.25rem;
-            }
-
-            .footer-links {
-                flex-wrap: wrap;
-                gap: 1rem 1.5rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .hero-title {
-                font-size: 2.2rem;
-                line-height: 1.2;
-            }
-
-            #heroTextReveal {
-                display: inline;
-            }
-
-            .gallery-spacer {
-                height: 2rem;
-            }
-
-            .contact {
-                margin-top: 0;
-                padding-top: 3rem;
-            }
-
-            .hero-subtitle {
-                font-size: 0.85rem;
-                letter-spacing: 0.2em;
-            }
-
-            .hero-desc {
-                font-size: 0.95rem;
-            }
-
-            .section-title {
-                font-size: 2rem;
-            }
-
-            .gallery {
-                grid-template-columns: 1fr;
-                gap: 1rem;
-                padding: 1rem;
-            }
-
-            .gallery-item {
-                border-radius: 12px;
-                aspect-ratio: 16/10;
-            }
-
-            .gallery-item img {
-                border-radius: 12px;
-            }
-
-            .stats-row {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            .stat-item {
-                text-align: center;
-            }
-        }
-
-        /* ===== HANGING MOBILE MENU ===== */
-        .mobile-menu {
-            position: fixed;
-            top: 70px;
-            left: 1.5rem;
-            right: 1.5rem;
-            background: var(--coffee-dark);
-            z-index: 2000;
-            border-radius: 12px;
-            padding: 1.5rem;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-            opacity: 0;
-            transform: translateY(-20px) scale(0.95);
-            pointer-events: none;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            max-height: calc(100vh - 100px);
-            overflow-y: auto;
-        }
-
-        .mobile-menu.active {
-            opacity: 1;
-            transform: translateY(0) scale(1);
-            pointer-events: all;
-        }
-
-        .mobile-menu::before {
-            content: '';
-            position: absolute;
-            top: -8px;
-            right: 20px;
-            width: 16px;
-            height: 16px;
-            background: var(--coffee-dark);
-            transform: rotate(45deg);
-            border-radius: 2px;
-        }
-
-        .mobile-menu-header {
-            display: none;
-        }
-
-        .mobile-menu-links {
-            list-style: none;
-        }
-
-        .mobile-menu-links li {
-            opacity: 0;
-            transform: translateY(10px);
-            transition: all 0.3s ease;
-        }
-
-        .mobile-menu.active .mobile-menu-links li {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .mobile-menu.active .mobile-menu-links li:nth-child(1) { transition-delay: 0.05s; }
-        .mobile-menu.active .mobile-menu-links li:nth-child(2) { transition-delay: 0.1s; }
-        .mobile-menu.active .mobile-menu-links li:nth-child(3) { transition-delay: 0.15s; }
-        .mobile-menu.active .mobile-menu-links li:nth-child(4) { transition-delay: 0.2s; }
-        .mobile-menu.active .mobile-menu-links li:nth-child(5) { transition-delay: 0.25s; }
-
-        .mobile-menu-links a {
-            display: block;
-            color: var(--cream);
-            text-decoration: none;
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.4rem;
-            font-weight: 400;
-            padding: 0.9rem 0;
-            border-bottom: 1px solid rgba(255,255,255,0.06);
-            transition: color 0.3s ease, padding-left 0.3s ease;
-        }
-
-        .mobile-menu-links li:last-child a {
-            border-bottom: none;
-        }
-
-        .mobile-menu-links a:hover {
-            color: var(--terracotta-light);
-            padding-left: 0.75rem;
-        }
-
-        .mobile-menu-footer {
-            padding-top: 1.5rem;
-            margin-top: 0.5rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-        }
-
-        .mobile-menu-btn.active span:nth-child(1) {
-            transform: rotate(45deg) translate(5px, 5px);
-        }
-
-        .mobile-menu-btn.active span:nth-child(2) {
-            opacity: 0;
-        }
-
-        .mobile-menu-btn.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(5px, -5deg);
-        }
-
-        .mobile-menu-btn span {
-            transition: all 0.3s ease;
-        }
-
-        body.menu-open {
-            overflow: hidden;
-        }
-
-        /* Mobile menu backdrop */
-        .menu-backdrop {
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,0.4);
-            backdrop-filter: blur(4px);
-            z-index: 1999;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.3s ease;
-        }
-
-        .menu-backdrop.active {
-            opacity: 1;
-            pointer-events: all;
         }
     </style>
 </head>
 <body>
-
     <!-- Navigation -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar">
         <a href="#" class="nav-logo">KURU</a>
-        <ul class="nav-links" id="navLinks">
+        <ul class="nav-links">
             <li><a href="#origin">Origin</a></li>
             <li><a href="#regions">Regions</a></li>
             <li><a href="#process">Process</a></li>
-            <li><a href="#services">Services</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+        <button class="mobile-menu-btn">
             <span></span>
             <span></span>
             <span></span>
         </button>
     </nav>
 
-    <!-- Mobile Menu Overlay -->
-    <div class="menu-backdrop" id="menuBackdrop"></div>
-    <div class="mobile-menu" id="mobileMenu">
-        <ul class="mobile-menu-links">
-            <li><a href="#origin">Origin</a></li>
-            <li><a href="#regions">Regions</a></li>
-            <li><a href="#process">Process</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="mobile-menu-footer">
-            <p style="color: rgba(245,240,232,0.4); font-size: 0.8rem;">KURU Ethiopia Coffee Development PLC</p>
-            <p style="color: rgba(245,240,232,0.3); font-size: 0.75rem; margin-top: 0.5rem;">Addis Ababa, Ethiopia</p>
-        </div>
-    </div>
-
     <!-- Hero Section -->
-    <section class="hero" id="home">
+    <section class="hero">
         <div class="hero-bg"></div>
         <div class="hero-content">
-            <p class="hero-subtitle">Ethiopia — Since 1992</p>
-            <h1 class="hero-title" id="heroTitle">
-                <span id="heroTextReveal">From the <em style="color: var(--terracotta-light);">Birthplace</em> of Coffee</span>
-            </h1>
-            <p class="hero-desc">KURU Ethiopia Coffee Development PLC sources, processes, and exports the finest Ethiopian specialty coffees — direct from farmers to the world.</p>
+            <h1 class="hero-subtitle">Ethiopian Heritage Coffee</h1>
+            <h2 class="hero-title">Discover the <span>Soul</span> of Coffee</h2>
+            <p class="hero-desc">From the misty highlands of Ethiopia, we bring you the world's finest specialty coffee beans, roasted to perfection.</p>
             <a href="#contact" class="hero-cta">
-                Request Samples
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                Order Now
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
                 </svg>
             </a>
-        </div>
-        <div class="scroll-indicator">
-            <span>Scroll</span>
-            <div class="scroll-line"></div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
         </div>
     </section>
 
     <!-- Origin Story -->
     <section class="section origin" id="origin">
-        <div class="section-header fade-in">
+        <div class="section-header">
             <p class="section-label">Our Story</p>
-            <h2 class="section-title">Three Decades of <em>Excellence</em></h2>
+            <h2 class="section-title">The <em>Birthplace</em> of Coffee</h2>
         </div>
         <div class="origin-grid">
-            <div class="origin-text fade-in">
-                <p>Founded in Addis Ababa, KURU Ethiopia Coffee Development PLC has spent over 30 years building deep relationships with coffee farming communities across Ethiopia's most celebrated growing regions.</p>
-                <p>Led by Abdurahman Mahdi — former Ethiopia Commodity Exchange (ECX) Board Member and Vice Chairman of the Ethiopia Commodity Exchange Actors Association — our team brings unparalleled expertise in sourcing, processing, and quality control.</p>
-                <div class="highlight">
-                    "At KURU we make a difference by taking care of sourcing, processing & quality control of all purchased coffees. We source directly from farmers and washing stations, and supervise the entire supply chain."
-                </div>
-                <p>Our wet mills, processing facilities, and cupping laboratory in Addis Ababa ensure every lot meets the highest international standards before it reaches your roastery.</p>
+            <div class="origin-text">
+                <p>In the heart of Ethiopia's highlands, where ancient traditions meet modern excellence, KURU Coffee was born. For centuries, coffee has been more than a beverage—it's a ceremony, a connection, a way of life.</p>
+                <p class="highlight">"From our family's hands to your cup"</p>
+                <p>We work directly with local farmers, honoring their heritage while ensuring sustainable practices. Every bean tells a story of dedication, passion, and respect for the land that has nurtured coffee since time immemorial.</p>
                 <div class="stats-row">
                     <div class="stat-item">
-                        <div class="stat-number">30+</div>
-                        <div class="stat-label">Years Experience</div>
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Farming Partners</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number">8</div>
-                        <div class="stat-label">Coffee Regions</div>
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">Years of Heritage</div>
                     </div>
                     <div class="stat-item">
                         <div class="stat-number">100%</div>
-                        <div class="stat-label">Traceable</div>
+                        <div class="stat-label">Sustainable</div>
                     </div>
                 </div>
             </div>
-            <div class="origin-image fade-in">
-                <img src="https://images.unsplash.com/photo-1511537632536-b7a575805d42?w=800&q=80" alt="Ethiopian coffee highlands">
+            <div class="origin-image">
+                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b3f7?w=600&h=600&fit=crop" alt="Ethiopian Coffee Farmers">
             </div>
         </div>
     </section>
 
     <!-- Coffee Regions -->
-    <section class="regions" id="regions">
-        <div class="section-header fade-in">
-            <p class="section-label">Our Origins</p>
-            <h2 class="section-title">Eight Distinct <em>Terroirs</em></h2>
+    <section class="section regions" id="regions">
+        <div class="section-header">
+            <p class="section-label">Coffee Regions</p>
+            <h2 class="section-title">Explore Our <em>Origins</em></h2>
         </div>
         <div class="regions-grid">
-            <div class="region-card fade-in">
-                <h3 class="region-name">Sidamo</h3>
-                <p class="region-flavors">Floral, Bright, Citrus, Lemony</p>
-                <div class="region-meta">
-                    <span>Washed & Natural</span>
-                    <span class="region-altitude">1,550–2,200m</span>
-                </div>
-            </div>
-            <div class="region-card fade-in">
+            <div class="region-card">
                 <h3 class="region-name">Yirgacheffe</h3>
-                <p class="region-flavors">Floral, Elegant, Juicy, Citrus</p>
+                <p class="region-flavors">Floral, tea-like, citrus notes</p>
                 <div class="region-meta">
-                    <span>Washed & Natural</span>
-                    <span class="region-altitude">1,750–2,200m</span>
+                    <span>Altitude: <span class="region-altitude">1,700-2,200m</span></span>
                 </div>
             </div>
-            <div class="region-card fade-in">
-                <h3 class="region-name">Guji</h3>
-                <p class="region-flavors">Mellow, Sweet, Complex, Jasmine, Berries</p>
+            <div class="region-card">
+                <h3 class="region-name">Sidamo</h3>
+                <p class="region-flavors">Fruity, winey, smooth body</p>
                 <div class="region-meta">
-                    <span>Washed & Natural</span>
-                    <span class="region-altitude">1,800–2,300m</span>
+                    <span>Altitude: <span class="region-altitude">1,500-2,200m</span></span>
                 </div>
             </div>
-            <div class="region-card fade-in">
-                <h3 class="region-name">Djimmah</h3>
-                <p class="region-flavors">Intense, Tropical Fruits, Chocolate, Winey</p>
-                <div class="region-meta">
-                    <span>Natural</span>
-                    <span class="region-altitude">1,400–2,000m</span>
-                </div>
-            </div>
-            <div class="region-card fade-in">
-                <h3 class="region-name">Limu</h3>
-                <p class="region-flavors">Fine, Cherries, Fruity, Sweet</p>
-                <div class="region-meta">
-                    <span>Washed & Natural</span>
-                    <span class="region-altitude">1,400–2,100m</span>
-                </div>
-            </div>
-            <div class="region-card fade-in">
-                <h3 class="region-name">Lekempti</h3>
-                <p class="region-flavors">Fruity, Honey, Juicy</p>
-                <div class="region-meta">
-                    <span>Natural</span>
-                    <span class="region-altitude">1,500–2,100m</span>
-                </div>
-            </div>
-            <div class="region-card fade-in">
+            <div class="region-card">
                 <h3 class="region-name">Harrar</h3>
-                <p class="region-flavors">Rich, Complex, Honey, Winey</p>
+                <p class="region-flavors">Berry, spice, full-bodied</p>
                 <div class="region-meta">
-                    <span>Natural</span>
-                    <span class="region-altitude">1,400–2,000m</span>
+                    <span>Altitude: <span class="region-altitude">1,500-2,000m</span></span>
                 </div>
             </div>
-            <div class="region-card fade-in">
-                <h3 class="region-name">Kaffa</h3>
-                <p class="region-flavors">Smooth, Winey</p>
+            <div class="region-card">
+                <h3 class="region-name">Djimmah</h3>
+                <p class="region-flavors">Earthy, chocolate, bold</p>
                 <div class="region-meta">
-                    <span>Wild Forest</span>
-                    <span class="region-altitude">1,300–1,900m</span>
+                    <span>Altitude: <span class="region-altitude">1,300-1,800m</span></span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Process -->
-    <section class="process" id="process">
-        <div class="section-header fade-in">
-            <p class="section-label">Our Approach</p>
-            <h2 class="section-title">From Cherry to <em>Export</em></h2>
+    <!-- Coffee Process -->
+    <section class="section process" id="process">
+        <div class="section-header">
+            <p class="section-label">Our Craft</p>
+            <h2 class="section-title">The <em>Perfect</em> Roast</h2>
         </div>
         <div class="process-steps">
-            <div class="process-step fade-in">
-                <div class="step-number">01</div>
-                <h3 class="step-title">Direct Sourcing</h3>
-                <p class="step-desc">We source cherries and parchment directly from farmers and washing stations across all major Ethiopian regions.</p>
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3 class="step-title">Selection</h3>
+                <p class="step-desc">Hand-picked green beans from our trusted farmer partners</p>
             </div>
-            <div class="process-step fade-in">
-                <div class="step-number">02</div>
-                <h3 class="step-title">Processing</h3>
-                <p class="step-desc">Our own wet mills and processing facilities ensure consistent quality from cherry selection through drying.</p>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3 class="step-title">Sorting</h3>
+                <p class="step-desc">Quality control and density separation for consistency</p>
             </div>
-            <div class="process-step fade-in">
-                <div class="step-number">03</div>
-                <h3 class="step-title">Quality Control</h3>
-                <p class="step-desc">Every lot is evaluated in our cupping laboratory against strict national and international standards.</p>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3 class="step-title">Roasting</h3>
+                <p class="step-desc">Precision roasting to unlock unique flavor profiles</p>
             </div>
-            <div class="process-step fade-in">
-                <div class="step-number">04</div>
-                <h3 class="step-title">Export</h3>
-                <p class="step-desc">As a registered ECX buyer, we manage the entire supply chain to deliver traceable coffee worldwide.</p>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3 class="step-title">Packaging</h3>
+                <p class="step-desc">Fresh-sealed for maximum flavor retention</p>
             </div>
         </div>
     </section>
 
     <!-- Services -->
-    <section class="services" id="services">
-        <div class="section-header fade-in">
+    <section class="section services">
+        <div class="section-header">
             <p class="section-label">What We Offer</p>
-            <h2 class="section-title">Our <em>Services</em></h2>
+            <h2 class="section-title">Premium <em>Coffee</em> Solutions</h2>
         </div>
         <div class="services-grid">
-            <div class="service-card fade-in">
+            <div class="service-card">
                 <div class="service-icon">☕</div>
-                <h3 class="service-title">Green Coffee Export</h3>
-                <p class="service-desc">Specialty and commercial green coffee beans from all Ethiopian regions. Custom lots, micro-lots, and bulk shipments available with full traceability documentation.</p>
-                <a href="#contact" class="service-link">Inquire →</a>
+                <h3 class="service-title">Specialty Beans</h3>
+                <p class="service-desc">Exclusively sourced single-origin and blended coffees for discerning palates</p>
+                <a href="#" class="service-link">Learn more →</a>
             </div>
-            <div class="service-card fade-in">
-                <div class="service-icon">🔥</div>
-                <h3 class="service-title">Roasting Services</h3>
-                <p class="service-desc">In-house roasting capabilities for clients seeking ready-to-brew Ethiopian coffee. Custom roast profiles tailored to your market and customer preferences.</p>
-                <a href="#contact" class="service-link">Inquire →</a>
+            <div class="service-card">
+                <div class="service-icon">🏢</div>
+                <h3 class="service-title">B2B Wholesale</h3>
+                <p class="service-desc">Partner with us for consistent, high-quality coffee supply to your establishment</p>
+                <a href="#" class="service-link">Learn more →</a>
             </div>
-            <div class="service-card fade-in">
-                <div class="service-icon">📋</div>
-                <h3 class="service-title">Quality Consulting</h3>
-                <p class="service-desc">Expert guidance on Ethiopian coffee selection, cupping, and quality assessment. Leverage our ECX experience and laboratory facilities for your sourcing decisions.</p>
-                <a href="#contact" class="service-link">Inquire →</a>
+            <div class="service-card">
+                <div class="service-icon">📚</div>
+                <h3 class="service-title">Education</h3>
+                <p class="service-desc">Workshops and cupping sessions to deepen your coffee appreciation</p>
+                <a href="#" class="service-link">Learn more →</a>
             </div>
         </div>
     </section>
 
     <!-- Gallery -->
-    <section class="gallery" style="margin-bottom: 0;">
+    <div class="gallery">
         <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1524350876685-274059332603?w=600&q=80" alt="Coffee cherries">
+            <img src="https://images.unsplash.com/photo-1459925985917-f1f573417d94?w=400&h=400&fit=crop" alt="Coffee farmers">
             <div class="gallery-overlay">
-                <p class="gallery-caption">Hand-picked at peak ripeness</p>
+                <span class="gallery-caption">Our Farmers</span>
             </div>
         </div>
         <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80" alt="Drying beds">
+            <img src="https://images.unsplash.com/photo-1513432490353-52f32b15fb12?w=400&h=400&fit=crop" alt="Roasting">
             <div class="gallery-overlay">
-                <p class="gallery-caption">Raised drying beds</p>
+                <span class="gallery-caption">Roasting Process</span>
             </div>
         </div>
         <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Cupping">
+            <img src="https://images.unsplash.com/photo-1514432324607-2e467f4af3fb?w=400&h=400&fit=crop" alt="Brewing">
             <div class="gallery-overlay">
-                <p class="gallery-caption">Cupping laboratory</p>
+                <span class="gallery-caption">Brewing Ritual</span>
             </div>
         </div>
         <div class="gallery-item">
-            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80" alt="Green beans">
+            <img src="https://images.unsplash.com/photo-1469022563149-aa64dbd37dae?w=400&h=400&fit=crop" alt="Community">
             <div class="gallery-overlay">
-                <p class="gallery-caption">Ready for export</p>
+                <span class="gallery-caption">Our Community</span>
             </div>
         </div>
-    </section>
-
-    <!-- Spacer between gallery and contact -->
+    </div>
     <div class="gallery-spacer"></div>
 
-    <!-- Contact -->
-    <section class="contact" id="contact">
-        <div class="section-header fade-in">
-            <p class="section-label" style="color: var(--terracotta-light);">Get in Touch</p>
-            <h2 class="section-title" style="color: var(--cream);">Start a <em>Conversation</em></h2>
-        </div>
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
         <div class="contact-grid">
-            <div class="contact-info fade-in">
-                <h3>Let's talk coffee</h3>
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
                 <div class="contact-detail">
                     <div class="contact-detail-icon">📍</div>
                     <div class="contact-detail-text">
-                        <strong>Headquarters</strong>
-                        Addis Ababa, Ethiopia<br>
-                        P.O. Box 120031
-                    </div>
-                </div>
-                <div class="contact-detail">
-                    <div class="contact-detail-icon">📧</div>
-                    <div class="contact-detail-text">
-                        <strong>Email</strong>
-                        fiyori.end@gmail.com
+                        <strong>Address</strong>
+                        Addis Ababa, Ethiopia
                     </div>
                 </div>
                 <div class="contact-detail">
                     <div class="contact-detail-icon">📞</div>
                     <div class="contact-detail-text">
                         <strong>Phone</strong>
-                        +251 114 160909
+                        +251 911 234 567
                     </div>
                 </div>
                 <div class="contact-detail">
-                    <div class="contact-detail-icon">🏢</div>
+                    <div class="contact-detail-icon">✉️</div>
                     <div class="contact-detail-text">
-                        <strong>Company</strong>
-                        KURU Ethiopia Coffee Development PLC<br>
-                        Registered ECX Buyer & Exporter
+                        <strong>Email</strong>
+                        hello@kurucoffee.com
                     </div>
                 </div>
             </div>
-            <div class="contact-form fade-in">
-                <form onsubmit="event.preventDefault(); alert('Thank you for your inquiry. We will contact you shortly.');">
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="company">Company</label>
-                            <input type="text" id="company" name="company" placeholder="Your company">
-                        </div>
-                    </div>
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Phone</label>
-                            <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890">
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="region">Region of Interest</label>
-                        <select id="region" name="region">
-                            <option value="">Select a region</option>
-                            <option value="sidamo">Sidamo</option>
-                            <option value="yirgacheffe">Yirgacheffe</option>
-                            <option value="guji">Guji</option>
-                            <option value="djimmah">Djimmah</option>
-                            <option value="limu">Limu</option>
-                            <option value="lekempti">Lekempti</option>
-                            <option value="harrar">Harrar</option>
-                            <option value="kaffa">Kaffa</option>
-                            <option value="multiple">Multiple Regions</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="volume">Estimated Volume</label>
-                        <select id="volume" name="volume">
-                            <option value="">Select volume</option>
-                            <option value="1-5">1–5 bags (60kg)</option>
-                            <option value="5-20">5–20 bags</option>
-                            <option value="20-100">20–100 bags</option>
-                            <option value="100+">100+ bags</option>
-                            <option value="container">Full Container</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" placeholder="Tell us about your coffee needs..."></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">Send Inquiry</button>
-                </form>
-            </div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-logo">KURU</div>
-        <p class="footer-tagline">From the birthplace of coffee, to the world's finest roasteries.</p>
+        <p class="footer-tagline">Premium Ethiopian Coffee for the World</p>
         <div class="footer-links">
-            <a href="#origin">Origin</a>
-            <a href="#regions">Regions</a>
-            <a href="#process">Process</a>
-            <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+            <a href="#">Sustainability</a>
+            <a href="#">Contact</a>
         </div>
-        <p class="footer-copy">© 2026 KURU Ethiopia Coffee Development PLC. All rights reserved.</p>
+        <div class="footer-copy">
+            &copy; 2024 KURU Coffee. All rights reserved.
+        </div>
     </footer>
 
     <script>
         // Navbar scroll effect
-        const navbar = document.getElementById('navbar');
+        const navbar = document.querySelector('.navbar');
         window.addEventListener('scroll', () => {
             if (window.scrollY > 100) {
                 navbar.classList.add('scrolled');
@@ -1698,228 +1308,25 @@
             }
         });
 
-        // Mobile Menu Toggle
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const menuBackdrop = document.getElementById('menuBackdrop');
-        const mobileMenuLinks = document.querySelectorAll('.mobile-menu-links a');
-
-        function openMobileMenu() {
-            mobileMenu.classList.add('active');
-            menuBackdrop.classList.add('active');
-            mobileMenuBtn.classList.add('active');
-            document.body.classList.add('menu-open');
-        }
-
-        function closeMobileMenu() {
-            mobileMenu.classList.remove('active');
-            menuBackdrop.classList.remove('active');
-            mobileMenuBtn.classList.remove('active');
-            document.body.classList.remove('menu-open');
-        }
-
-        mobileMenuBtn.addEventListener('click', () => {
-            if (mobileMenu.classList.contains('active')) {
-                closeMobileMenu();
-            } else {
-                openMobileMenu();
-            }
-        });
-
-        menuBackdrop.addEventListener('click', closeMobileMenu);
-
-        // Close menu when clicking a link
-        mobileMenuLinks.forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                closeMobileMenu();
-                const target = document.querySelector(link.getAttribute('href'));
-                if (target) {
-                    setTimeout(() => {
-                        target.scrollIntoView({
-                            behavior: 'smooth',
-                            block: 'start'
-                        });
-                    }, 300);
-                }
-            });
-        });
-
-        // Close menu on escape key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
-                closeMobileMenu();
-            }
-        });
-
-        // Close menu on window resize to desktop
-        window.addEventListener('resize', () => {
-            if (window.innerWidth > 768 && mobileMenu.classList.contains('active')) {
-                closeMobileMenu();
-            }
-        });
-
-        // Intersection Observer for fade-in animations
+        // Fade-in animation on scroll
         const observerOptions = {
             threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
+            rootMargin: '0px 0px -100px 0px'
         };
 
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
                 }
             });
         }, observerOptions);
 
-        document.querySelectorAll('.fade-in').forEach(el => {
+        // Observe all fade-in elements (excluding hero-title)
+        document.querySelectorAll('.fade-in:not(.hero-title)').forEach(el => {
             observer.observe(el);
         });
-
-        // Smooth scroll for all anchor links (nav + footer)
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                // Skip if it's a mobile menu link (handled separately)
-                if (this.closest('.mobile-menu-links')) return;
-
-                e.preventDefault();
-                const href = this.getAttribute('href');
-                if (href === '#') {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                    return;
-                }
-                const target = document.querySelector(href);
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // ===== COLOR CHANGING TEXT ON SCROLL =====
-        (function() {
-            const heroTitle = document.getElementById('heroTitle');
-            const heroTextReveal = document.getElementById('heroTextReveal');
-            if (!heroTitle || !heroTextReveal) return;
-
-            // Split text into individual character spans
-            const text = heroTextReveal.innerHTML;
-            const tempDiv = document.createElement('div');
-            tempDiv.innerHTML = text;
-
-            function processNode(node) {
-                if (node.nodeType === Node.TEXT_NODE) {
-                    const chars = node.textContent.split('');
-                    const wrapper = document.createElement('span');
-                    chars.forEach(char => {
-                        const span = document.createElement('span');
-                        span.textContent = char === ' ' ? ' ' : char;
-                        span.style.display = 'inline-block';
-                        span.style.transition = 'color 0.15s ease';
-                        span.style.color = 'rgba(245, 240, 232, 0.12)';
-                        span.className = 'hero-char';
-                        wrapper.appendChild(span);
-                    });
-                    return wrapper;
-                } else if (node.nodeType === Node.ELEMENT_NODE) {
-                    const clone = node.cloneNode(false);
-                    Array.from(node.childNodes).forEach(child => {
-                        clone.appendChild(processNode(child));
-                    });
-                    return clone;
-                }
-                return node;
-            }
-
-            const newContent = document.createElement('span');
-            Array.from(tempDiv.childNodes).forEach(node => {
-                newContent.appendChild(processNode(node));
-            });
-
-            heroTextReveal.innerHTML = '';
-            heroTextReveal.appendChild(newContent);
-
-            const chars = heroTextReveal.querySelectorAll('.hero-char');
-            const emChars = heroTextReveal.querySelectorAll('em .hero-char');
-
-            function updateTextColor() {
-                const scrollY = window.scrollY;
-                const vh = window.innerHeight;
-                const progress = Math.min(scrollY / (vh * 0.5), 1);
-
-                chars.forEach((char, index) => {
-                    const threshold = index / chars.length;
-                    const isColored = progress > threshold;
-
-                    if (char.closest('em')) {
-                        char.style.color = isColored ? '#D4917A' : 'rgba(245, 240, 232, 0.12)';
-                        if (isColored) char.style.textShadow = '0 0 15px rgba(212, 145, 122, 0.3)';
-                        else char.style.textShadow = 'none';
-                    } else {
-                        char.style.color = isColored ? '#F5F0E8' : 'rgba(245, 240, 232, 0.12)';
-                        if (isColored) char.style.textShadow = '0 0 10px rgba(245, 240, 232, 0.1)';
-                        else char.style.textShadow = 'none';
-                    }
-                });
-            }
-
-            window.addEventListener('scroll', updateTextColor, { passive: true });
-            updateTextColor();
-        })();
-
-        // ===== SECTION HEADING COLOR REVEAL =====
-        (function() {
-            const sectionHeadings = document.querySelectorAll('.section-title');
-
-            sectionHeadings.forEach(heading => {
-                const text = heading.innerHTML;
-                // Only process if not already processed
-                if (!heading.querySelector('.char-reveal')) {
-                    const words = text.split(' ');
-                    heading.innerHTML = words.map((word, wi) => {
-                        if (word.startsWith('<em>') && word.endsWith('</em>')) {
-                            const inner = word.replace(/<\/em>/g, '').replace(/<em>/g, '');
-                            const chars = inner.split('').map((char, ci) => 
-                                `<span class="char-reveal char-terracotta" data-index="${wi}_${ci}">${char}</span>`
-                            ).join('');
-                            return `<em>${chars}</em>`;
-                        }
-                        const chars = word.split('').map((char, ci) => 
-                            `<span class="char-reveal" data-index="${wi}_${ci}">${char}</span>`
-                        ).join('');
-                        return chars;
-                    }).join('<span class="char-space">&nbsp;</span>');
-                }
-            });
-
-            const charObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        const heading = entry.target;
-                        const chars = heading.querySelectorAll('.char-reveal');
-                        const totalChars = chars.length;
-
-                        chars.forEach((char, index) => {
-                            setTimeout(() => {
-                                char.style.color = char.classList.contains('char-terracotta') 
-                                    ? 'var(--terracotta)' 
-                                    : 'var(--coffee-dark)';
-                                char.style.opacity = '1';
-                                char.style.transform = 'translateY(0)';
-                            }, index * 30);
-                        });
-
-                        charObserver.unobserve(heading);
-                    }
-                });
-            }, { threshold: 0.3 });
-
-            sectionHeadings.forEach(h => charObserver.observe(h));
-        })();
     </script>
-
 </body>
 </html>
